@@ -1,5 +1,4 @@
 import org.lwjgl.Lwjgl.Preset
-import org.lwjgl.Lwjgl.implementation
 import org.lwjgl.Release
 import org.lwjgl.lwjgl
 
@@ -32,6 +31,7 @@ dependencies {
     testImplementation(platform("org.junit:junit-bom:5.10.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
+    compileOnly("com.badlogicgames.gdx:gdx:1.13.5")
     lwjgl {
         version = Release.latest
         implementation(Preset.minimalOpenGL)
