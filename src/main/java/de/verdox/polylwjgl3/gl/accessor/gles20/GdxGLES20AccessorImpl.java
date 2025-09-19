@@ -233,7 +233,7 @@ public class GdxGLES20AccessorImpl implements GLES20Accessor {
 
     @Override
     public void glCompressedTexSubImage2D(@NativeType("GLenum") int target, @NativeType("GLint") int level, @NativeType("GLint") int xoffset, @NativeType("GLint") int yoffset, @NativeType("GLsizei") int width, @NativeType("GLsizei") int height, @NativeType("GLenum") int format, @NativeType("void const *") ByteBuffer data) {
-        Gdx.gl20.glCompressedTexSubImage2D(target, level, xoffset, yoffset, width, height, format, data.position(),data);
+        Gdx.gl20.glCompressedTexSubImage2D(target, level, xoffset, yoffset, width, height, format, data.position(), data);
     }
 
     @Override
@@ -460,18 +460,18 @@ public class GdxGLES20AccessorImpl implements GLES20Accessor {
 
     @Override
     public void glGenBuffers(@NativeType("GLuint *") IntBuffer buffers) {
-        Gdx.gl20.glGenBuffers(buffers);
+        Gdx.gl20.glGenBuffers(buffers.position(), buffers);
     }
 
     @NativeType("void")
     @Override
     public int glGenBuffers() {
-        return Gdx.gl20.glGenBuffers();
+        return Gdx.gl20.glGenBuffer();
     }
 
     @Override
     public void glGenBuffers(@NativeType("GLuint *") int[] buffers) {
-        Gdx.gl20.glGenBuffers(buffers);
+        Gdx.gl20.glGenBuffers(buffers.length, IntBuffer.wrap(buffers));
     }
 
     @Override
@@ -486,18 +486,18 @@ public class GdxGLES20AccessorImpl implements GLES20Accessor {
 
     @Override
     public void glGenFramebuffers(@NativeType("GLuint *") IntBuffer framebuffers) {
-        Gdx.gl20.glGenFramebuffers(framebuffers);
+        Gdx.gl20.glGenFramebuffers(framebuffers.position(), framebuffers);
     }
 
     @NativeType("void")
     @Override
     public int glGenFramebuffers() {
-        return Gdx.gl20.glGenFramebuffers();
+        return Gdx.gl20.glGenFramebuffer();
     }
 
     @Override
     public void glGenFramebuffers(@NativeType("GLuint *") int[] framebuffers) {
-        Gdx.gl20.glGenFramebuffers(framebuffers);
+        Gdx.gl20.glGenFramebuffers(framebuffers.length, IntBuffer.wrap(framebuffers));
     }
 
     @Override
@@ -539,7 +539,7 @@ public class GdxGLES20AccessorImpl implements GLES20Accessor {
 
     @Override
     public void glGenTextures(@NativeType("GLuint *") int[] textures) {
-        Gdx.gl20.glGenTextures(textures);
+        Gdx.gl20.glGenTextures(textures.length, IntBuffer.wrap(textures));
     }
 
     @Override
@@ -555,7 +555,7 @@ public class GdxGLES20AccessorImpl implements GLES20Accessor {
     @NativeType("void")
     @Override
     public String glGetActiveAttrib(@NativeType("GLuint") int program, @NativeType("GLuint") int index, @NativeType("GLsizei") int bufSize, @NativeType("GLint *") IntBuffer size, @NativeType("GLenum *") IntBuffer type) {
-        return Gdx.gl20.glGetActiveAttrib(program, index, bufSize, size, type);
+        return Gdx.gl20.glGetActiveAttrib(program, index, size, type);
     }
 
     @NativeType("void")
@@ -1618,7 +1618,7 @@ public class GdxGLES20AccessorImpl implements GLES20Accessor {
 
     @Override
     public void glVertexAttrib1fv(@NativeType("GLuint") int index, @NativeType("GLfloat const *") float[] v) {
-        Gdx.gl20.glVertexAttrib1fv(index, v);
+        Gdx.gl20.glVertexAttrib1fv(index, FloatBuffer.wrap(v));
     }
 
     @Override
