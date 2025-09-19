@@ -1,7 +1,6 @@
 package de.verdox.polylwjgl3.gl.accessor.gles30;
 
 import de.verdox.polylwjgl3.gl.accessor.gles20.GLES20Accessor;
-import de.verdox.polylwjgl3.gl.accessor.gles20.GLES20AccessorImpl;
 import de.verdox.polylwjgl3.gl.functions.glBeginQuery;
 import de.verdox.polylwjgl3.gl.functions.glBeginTransformFeedback;
 import de.verdox.polylwjgl3.gl.functions.glBindBufferBase;
@@ -121,17 +120,6 @@ import de.verdox.polylwjgl3.gl.functions.glVertexAttribI4ui;
 import de.verdox.polylwjgl3.gl.functions.glVertexAttribI4uiv;
 import de.verdox.polylwjgl3.gl.functions.glVertexAttribIPointer;
 import de.verdox.polylwjgl3.gl.functions.glWaitSync;
-import java.nio.*;
-import javax.annotation.*;
-import org.jetbrains.annotations.*;
-import org.lwjgl.*;
-import org.lwjgl.opengles.GLES30;
-import org.lwjgl.system.*;
-import org.lwjgl.system.APIUtil.*;
-import org.lwjgl.system.Checks.*;
-import org.lwjgl.system.JNI.*;
-import org.lwjgl.system.MemoryStack.*;
-import org.lwjgl.system.MemoryUtil.*;
 
 /**
  * OpenGL ES 3.0 Accessor — 3D/immutable textures, integer attributes & uniforms, MRT,

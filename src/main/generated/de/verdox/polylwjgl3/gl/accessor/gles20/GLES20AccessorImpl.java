@@ -1,15 +1,10 @@
 package de.verdox.polylwjgl3.gl.accessor.gles20;
 
 import java.nio.*;
-import javax.annotation.*;
+
 import org.jetbrains.annotations.*;
 import org.lwjgl.*;
-import org.lwjgl.opengles.GLES20;
 import org.lwjgl.system.*;
-import org.lwjgl.system.Checks.*;
-import org.lwjgl.system.JNI.*;
-import org.lwjgl.system.MemoryStack.*;
-import org.lwjgl.system.MemoryUtil.*;
 
 public class GLES20AccessorImpl implements GLES20Accessor {
 
